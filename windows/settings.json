@@ -1,18 +1,10 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": 
+    "actions":
     [
         {
-            "command": 
-            {
-                "action": "resizePane",
-                "direction": "up"
-            },
-            "id": "User.resizePane.6CD791B"
-        },
-        {
-            "command": 
+            "command":
             {
                 "action": "copy",
                 "singleLine": false
@@ -20,11 +12,47 @@
             "id": "User.copy.644BA8F2"
         },
         {
+            "command":
+            {
+                "action": "resizePane",
+                "direction": "up"
+            },
+            "id": "User.resizePane.6CD791B"
+        },
+        {
             "command": "paste",
             "id": "User.paste"
         },
         {
-            "command": 
+            "command":
+            {
+                "action": "moveFocus",
+                "direction": "down"
+            },
+            "id": "User.moveFocus.F747588A"
+        },
+        {
+            "command": "find",
+            "id": "User.find"
+        },
+        {
+            "command": "toggleFullscreen",
+            "id": "User.toggleFullscreen"
+        },
+        {
+            "command":
+            {
+                "action": "resizePane",
+                "direction": "left"
+            },
+            "id": "User.resizePane.2A0DA8E0"
+        },
+        {
+            "command": "toggleFocusMode",
+            "id": "User.toggleFocusMode"
+        },
+        {
+            "command":
             {
                 "action": "splitPane",
                 "split": "auto",
@@ -33,35 +61,7 @@
             "id": "User.splitPane.A6751878"
         },
         {
-            "command": "toggleFocusMode",
-            "id": "User.toggleFocusMode"
-        },
-        {
-            "command": "find",
-            "id": "User.find"
-        },
-        {
-            "command": 
-            {
-                "action": "moveFocus",
-                "direction": "down"
-            },
-            "id": "User.moveFocus.F747588A"
-        },
-        {
-            "command": 
-            {
-                "action": "resizePane",
-                "direction": "left"
-            },
-            "id": "User.resizePane.2A0DA8E0"
-        },
-        {
-            "command": "toggleFullscreen",
-            "id": "User.toggleFullscreen"
-        },
-        {
-            "command": 
+            "command":
             {
                 "action": "resizePane",
                 "direction": "down"
@@ -69,7 +69,7 @@
             "id": "User.resizePane.F747588A"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "moveFocus",
                 "direction": "left"
@@ -77,7 +77,7 @@
             "id": "User.moveFocus.2A0DA8E0"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "resizePane",
                 "direction": "right"
@@ -89,7 +89,7 @@
             "id": "User.closePane"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "moveFocus",
                 "direction": "right"
@@ -97,7 +97,7 @@
             "id": "User.moveFocus.87C324ED"
         },
         {
-            "command": 
+            "command":
             {
                 "action": "moveFocus",
                 "direction": "up"
@@ -108,12 +108,9 @@
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-    "keybindings": 
+    "firstWindowPreference": "defaultProfile",
+    "keybindings":
     [
-        {
-            "id": null,
-            "keys": "alt+shift+up"
-        },
         {
             "id": "User.find",
             "keys": "ctrl+shift+f"
@@ -124,11 +121,15 @@
         },
         {
             "id": null,
-            "keys": "alt+shift+down"
+            "keys": "alt+shift+up"
         },
         {
             "id": null,
             "keys": "ctrl+c"
+        },
+        {
+            "id": null,
+            "keys": "alt+shift+down"
         },
         {
             "id": null,
@@ -151,12 +152,12 @@
             "keys": "alt+right"
         },
         {
-            "id": "User.toggleFullscreen",
-            "keys": "alt+shift+f"
-        },
-        {
             "id": null,
             "keys": "alt+up"
+        },
+        {
+            "id": "User.toggleFullscreen",
+            "keys": "alt+shift+f"
         },
         {
             "id": null,
@@ -203,12 +204,12 @@
             "keys": "alt+shift+l"
         },
         {
-            "id": "User.moveFocus.87C324ED",
-            "keys": "alt+l"
-        },
-        {
             "id": "User.closePane",
             "keys": "alt+q"
+        },
+        {
+            "id": "User.moveFocus.87C324ED",
+            "keys": "alt+l"
         },
         {
             "id": "User.moveFocus.F747588A",
@@ -227,29 +228,29 @@
             "keys": "alt+f"
         }
     ],
-    "newTabMenu": 
+    "newTabMenu":
     [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
+    "profiles":
     {
-        "defaults": 
+        "defaults":
         {
-            "background": "#22252E",
             "backgroundImageOpacity": 0.55,
-            "colorScheme": "catppuccin-mocha",
+            "colorScheme": "Ottosson",
             "cursorShape": "filledBox",
-            "font": 
+            "font":
             {
                 "face": "CaskaydiaCove Nerd Font",
                 "size": 11
             },
-            "opacity": 75,
+            "opacity": 90,
+            "selectionBackground": "#FFC944",
             "useAcrylic": true
         },
-        "list": 
+        "list":
         [
             {
                 "backgroundImage": null,
@@ -265,17 +266,25 @@
                 "name": "Prompt de comando"
             },
             {
-                "guid": "{2c4de342-38b7-51cf-b940-2309a097f518}",
+                "guid": "{ce69eef7-796e-5a6d-813f-ed722430a103}",
                 "hidden": false,
-                "name": "Ubuntu",
-                "source": "Windows.Terminal.Wsl"
+                "name": "Ubuntu-22.04",
+                "source": "Microsoft.WSL"
+            },
+            {
+                "commandline": "ssh -m hmac-sha2-512 pof1av@rbadmin_app2@si0vm06704.de.bosch.com@rb-psmp.bosch.com",
+                "guid": "{2add9ce6-0b4c-4a78-bcb9-33530c9bfebc}",
+                "hidden": false,
+                "icon": "\u2601\ufe0f",
+                "name": "MFD Test Server (admin2)",
+                "tabTitle": "MFD Test Server"
             }
         ]
     },
-    "schemes": 
+    "schemes":
     [
         {
-            "background": "#010101",
+            "background": "#1E1E2E",
             "black": "#45475A",
             "blue": "#89B4FA",
             "brightBlack": "#585B70",
@@ -304,5 +313,6 @@
     "tabSwitcherMode": "mru",
     "tabWidthMode": "equal",
     "themes": [],
-    "useAcrylicInTabRow": true
+    "useAcrylicInTabRow": true,
+    "windowingBehavior": "useAnyExisting"
 }
