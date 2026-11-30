@@ -22,7 +22,7 @@
             "style": "folder"
           },
           "template": "{{ .Path }} ",
-          "foreground": "#55B9C4",
+          "foreground": "#f0982e",
           "type": "path",
           "style": "plain"
         },
@@ -31,7 +31,7 @@
             "fetch_status": true
           },
           "template": "<#ffffff>on</> {{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }} \uf044 {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf046 {{ .Staging.String }}{{ end }} ",
-          "foreground": "#C678DD",
+          "foreground": "#78cddd",
           "type": "git",
           "style": "plain"
         },

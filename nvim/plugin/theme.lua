@@ -14,5 +14,4 @@ transparent.setup({
 		"BlinkCmpMenuBorder",
 	},
 })
-transparent.clear_prefix("NeoTree")
--- transparent.clear_prefix('lualine')
+-- transparent.clear_prefix("lualine")

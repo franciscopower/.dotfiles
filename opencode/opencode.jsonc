@@ -1,25 +1,41 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "autoupdate": true,
   "mcp": {
-    "ado": {
-      "type": "local",
-      "enabled": false,
-      "command": [
-        "npx",
-        "-y",
-        "@azure-devops/mcp@next",
-        "HC-MFD"
-      ]
-    },
-    "chrome-devtools": {
-      "type": "local",
-      "enabled": false,
-      "command": [
-        "npx",
-        "-y",
-        "chrome-devtools-mcp@latest"
-      ]
+    "servers": {
+      "ado": {
+        "type": "local",
+        "command": [
+          "pnpm",
+          "exec",
+          "-y",
+          "mcp-server-azuredevops",
+          "HC-MFD",
+          "--authentication",
+          "pat"
+        ],
+        "environment": {
+          "PERSONAL_ACCESS_TOKEN": "{env:PERSONAL_ACCESS_TOKEN}",
+          "NODE_USE_ENV_PROXY": "1"
+        },
+        "timeout": {
+          "startup": 90000,
+          "catalog": 90000
+        }
+      },
+      // "chrome-devtools": {
+      //   "type": "local",
+      //   "command": [
+      //     "pnpm",
+      //     "exec",
+      //     "-y",
+      //     "chrome-devtools-mcp",
+      //     "--autoConnect"
+      //   ]
+      // },
+      "cms-mcp-server": {
+        "type": "remote",
+        "url": "https://maestro-ai.hcdevops.app.bosch.com/mcp/cms"
+      },
     }
   }
 }
